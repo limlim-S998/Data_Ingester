@@ -1,0 +1,33 @@
+# Downloaded data — never commit these
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Common data file formats (outputs, not source)
+*.sqlite
+*.db
+*.csv
+*.parquet
+*.xlsx
+*.xls
+*.json
+*.gz
+*.zip
+*.tar
+*.tar.gz
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
